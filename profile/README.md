@@ -1,6 +1,6 @@
 <div align="center">
 
-![Raibid Labs](https://raw.githubusercontent.com/raibid-labs/.github/main/raibid-labs-logo.png)
+![Raibid Labs](https://raw.githubusercontent.com/raibid-labs/.github/main/raibid-labs-g3.jpeg)
 
 # Raibid Labs
 
